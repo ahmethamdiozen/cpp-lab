@@ -7,9 +7,9 @@ int topla( int a, int b) {
 
 int main() {
 
-    // int toplam = topla(5, 10.2);
+    int toplam = topla(5, 10);
     std::string message = "Hello, World!";
-    std::cout << message << std::endl;
+    std::cout << toplam << std::endl;
     std::cout << "This is a simple C++ program." << std::endl;
     return 0;
 }
